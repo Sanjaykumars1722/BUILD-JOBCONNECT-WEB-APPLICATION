@@ -1,0 +1,257 @@
+[
+  {
+    "id": "job-101",
+    "title": "Frontend Developer",
+    "company": "CloudNova Technologies",
+    "companyInfo": "CloudNova Technologies builds cloud-native developer analytics platforms trusted by over 400 engineering teams across India and Southeast Asia.",
+    "location": "Bengaluru, India",
+    "workMode": "Hybrid",
+    "type": "Full-Time",
+    "experience": "Entry Level",
+    "salary": "â‚¹8 - 12 LPA",
+    "salaryMin": 800000,
+    "skills": ["HTML5", "CSS3", "JavaScript (ES6+)", "REST APIs", "Git", "Responsive Design"],
+    "description": "We are looking for a detail-oriented Frontend Developer to build fast, accessible, and responsive web interfaces for our developer dashboard. You will collaborate closely with product designers and backend engineers to turn user workflows into clean, maintainable ES6+ code.",
+    "responsibilities": [
+      "Build modular, responsive UI components using semantic HTML5, modern CSS3, and vanilla/framework JavaScript.",
+      "Integrate frontend views with RESTful JSON APIs and handle loading, empty, and error states gracefully.",
+      "Optimize page rendering performance and ensure cross-browser compatibility on Chrome, Edge, and Firefox.",
+      "Participate in code reviews and maintain clean version control workflows using Git and GitHub."
+    ],
+    "featured": true,
+    "postedDate": "2026-12-13T09:30:00.000Z"
+  },
+  {
+    "id": "job-102",
+    "title": "Full-Stack Web Development Intern",
+    "company": "FinEdge Solutions",
+    "companyInfo": "FinEdge Solutions is a fast-growing fintech startup simplifying digital invoicing and cashflow analytics for small businesses.",
+    "location": "Remote",
+    "workMode": "Remote",
+    "type": "Internship",
+    "experience": "Entry Level",
+    "salary": "â‚¹25,000 / month",
+    "salaryMin": 300000,
+    "skills": ["HTML5", "CSS3", "JavaScript", "Node.js", "Express.js", "REST APIs"],
+    "description": "Join our engineering team for a 6-month paid Full-Stack Web Development Internship. You will gain hands-on experience building customer-facing web portals, designing Express.js endpoints, and shipping real features to production with mentorship from senior engineers.",
+    "responsibilities": [
+      "Develop responsive web pages and interactive client-side forms using Fetch API.",
+      "Assist in building and testing REST API endpoints in Node.js and Express.js.",
+      "Write clean validation logic and debug API integration issues using browser DevTools.",
+      "Collaborate in daily standups and sprint demos."
+    ],
+    "featured": false,
+    "postedDate": "2026-12-14T08:00:00.000Z"
+  },
+  {
+    "id": "job-103",
+    "title": "Backend Node.js Developer",
+    "company": "StreamLine Logistics",
+    "companyInfo": "StreamLine Logistics powers real-time fleet tracking and warehouse automation for e-commerce brands.",
+    "location": "Hyderabad, India",
+    "workMode": "On-site",
+    "type": "Full-Time",
+    "experience": "Mid Level",
+    "salary": "â‚¹14 - 20 LPA",
+    "salaryMin": 1400000,
+    "skills": ["Node.js", "Express.js", "RESTful APIs", "PostgreSQL", "Docker", "Git"],
+    "description": "StreamLine Logistics is seeking a Backend Node.js Developer to architect scalable microservices and reliable REST APIs for shipment tracking. Ideal candidates enjoy designing clean API contracts, optimizing throughput, and writing resilient error-handling middleware.",
+    "responsibilities": [
+      "Design and maintain RESTful APIs using Node.js and Express.js.",
+      "Implement robust request validation, structured logging, and automated integration tests.",
+      "Collaborate with frontend teams to deliver low-latency JSON endpoints.",
+      "Monitor API health and troubleshoot production bottlenecks."
+    ],
+    "featured": true,
+    "postedDate": "2026-12-12T11:15:00.000Z"
+  },
+  {
+    "id": "job-104",
+    "title": "UI/UX & Frontend Engineering Intern",
+    "company": "PixelCraft Studio",
+    "companyInfo": "PixelCraft Studio is a digital product agency crafting SaaS applications and design systems for global clients.",
+    "location": "Mumbai, India",
+    "workMode": "Hybrid",
+    "type": "Internship",
+    "experience": "Entry Level",
+    "salary": "â‚¹20,000 / month",
+    "salaryMin": 240000,
+    "skills": ["HTML5", "CSS3", "Flexbox & Grid", "JavaScript", "Figma", "Accessibility"],
+    "description": "Passionate about turning clean designs into pixel-accurate, responsive web experiences? As a UI/UX & Frontend Engineering Intern, you will translate Figma prototypes into reusable HTML/CSS/JS components with smooth animations and mobile-first layouts.",
+    "responsibilities": [
+      "Convert design mockups into responsive layouts using CSS Grid, Flexbox, and custom properties.",
+      "Build interactive modals, filters, and form validation flows in vanilla JavaScript.",
+      "Audit pages for WCAG contrast, keyboard navigation, and mobile usability."
+    ],
+    "featured": false,
+    "postedDate": "2026-12-13T14:20:00.000Z"
+  },
+  {
+    "id": "job-105",
+    "title": "Junior Software Engineer (Full-Stack)",
+    "company": "EduSpark Learning",
+    "companyInfo": "EduSpark Learning builds interactive STEM learning platforms reaching 1.5M students nationwide.",
+    "location": "Pune, India",
+    "workMode": "Hybrid",
+    "type": "Full-Time",
+    "experience": "Entry Level",
+    "salary": "â‚¹7 - 10 LPA",
+    "salaryMin": 700000,
+    "skills": ["JavaScript (ES6)", "Node.js", "Express.js", "HTML5", "CSS3", "SQL"],
+    "description": "We are hiring a Junior Software Engineer to help scale our student assessment portal and educator analytics dashboard. Great opportunity for recent graduates or early-career developers looking for full-stack ownership.",
+    "responsibilities": [
+      "Build end-to-end features spanning responsive frontend views and Express.js APIs.",
+      "Write clean, well-documented code and participate in peer code reviews.",
+      "Improve application reliability by adding client and server-side input validation."
+    ],
+    "featured": true,
+    "postedDate": "2026-12-11T10:00:00.000Z"
+  },
+  {
+    "id": "job-106",
+    "title": "Backend API Intern (Node.js)",
+    "company": "HealthBridge Tech",
+    "companyInfo": "HealthBridge Tech connects clinics and diagnostic labs through secure digital appointment and report workflows.",
+    "location": "Bengaluru, India",
+    "workMode": "On-site",
+    "type": "Internship",
+    "experience": "Entry Level",
+    "salary": "â‚¹22,000 / month",
+    "salaryMin": 264000,
+    "skills": ["Node.js", "Express.js", "JSON", "Postman", "Git", "REST APIs"],
+    "description": "Work alongside our platform team to design, document, and test REST APIs powering clinic scheduling and patient notifications. Pre-placement offer (PPO) available based on internship performance.",
+    "responsibilities": [
+      "Develop Express.js route handlers and middleware for CRUD operations.",
+      "Validate request payloads and write clear API documentation.",
+      "Test endpoints thoroughly using Postman and automated scripts."
+    ],
+    "featured": false,
+    "postedDate": "2026-12-12T16:45:00.000Z"
+  },
+  {
+    "id": "job-107",
+    "title": "Senior JavaScript Engineer",
+    "company": "Veritas Data Systems",
+    "companyInfo": "Veritas Data Systems delivers enterprise observability and real-time log intelligence tools.",
+    "location": "Remote",
+    "workMode": "Remote",
+    "type": "Full-Time",
+    "experience": "Senior Level",
+    "salary": "â‚¹24 - 32 LPA",
+    "salaryMin": 2400000,
+    "skills": ["JavaScript (ES6+)", "TypeScript", "Node.js", "System Design", "Performance", "CI/CD"],
+    "description": "Lead frontend architecture and shared API client design for our high-throughput analytics workspace. You will mentor junior developers, establish engineering standards, and drive sub-second UI responsiveness.",
+    "responsibilities": [
+      "Architect scalable client-side state and API integration layers.",
+      "Establish code quality, accessibility, and browser testing standards.",
+      "Mentor engineers and lead technical design reviews across teams."
+    ],
+    "featured": true,
+    "postedDate": "2026-12-10T09:00:00.000Z"
+  },
+  {
+    "id": "job-108",
+    "title": "Software Quality & Testing Intern",
+    "company": "CartWave Commerce",
+    "companyInfo": "CartWave Commerce provides headless storefront APIs for direct-to-consumer retail brands.",
+    "location": "Delhi NCR, India",
+    "workMode": "Hybrid",
+    "type": "Internship",
+    "experience": "Entry Level",
+    "salary": "â‚¹18,000 / month",
+    "salaryMin": 216000,
+    "skills": ["JavaScript", "REST APIs", "Browser DevTools", "Test Plans", "Git"],
+    "description": "Help ensure rock-solid web storefronts and API reliability. You will test responsive layouts across Chrome, Edge, and Firefox, verify REST API responses, and write clear bug reports.",
+    "responsibilities": [
+      "Execute functional, form validation, and cross-browser UI test suites.",
+      "Verify REST API status codes, payloads, and error handling.",
+      "Collaborate with developers to reproduce and verify bug fixes."
+    ],
+    "featured": false,
+    "postedDate": "2026-12-11T15:30:00.000Z"
+  },
+  {
+    "id": "job-109",
+    "title": "Part-Time Web Developer",
+    "company": "GreenGrid Energy",
+    "companyInfo": "GreenGrid Energy tracks solar microgrid performance for commercial campuses across India.",
+    "location": "Remote",
+    "workMode": "Remote",
+    "type": "Part-Time",
+    "experience": "Mid Level",
+    "salary": "â‚¹6 - 8 LPA",
+    "salaryMin": 600000,
+    "skills": ["HTML5", "CSS3", "JavaScript", "Fetch API", "Charting", "Node.js"],
+    "description": "Flexible 20-hour/week remote role maintaining our customer reporting portal and building interactive energy usage summaries powered by REST APIs.",
+    "responsibilities": [
+      "Build responsive summary views consuming real-time REST endpoints.",
+      "Maintain clean stylesheets and resolve mobile layout issues.",
+      "Ship incremental improvements on a weekly release cadence."
+    ],
+    "featured": false,
+    "postedDate": "2026-12-09T12:00:00.000Z"
+  },
+  {
+    "id": "job-110",
+    "title": "Product Engineer (API & Integrations)",
+    "company": "SyncFlow Automation",
+    "companyInfo": "SyncFlow Automation builds workflow connectors linking CRM, HR, and billing apps.",
+    "location": "Hyderabad, India",
+    "workMode": "Hybrid",
+    "type": "Full-Time",
+    "experience": "Mid Level",
+    "salary": "â‚¹15 - 21 LPA",
+    "salaryMin": 1500000,
+    "skills": ["Node.js", "Express.js", "REST APIs", "JavaScript", "Webhooks", "Git"],
+    "description": "Join SyncFlow to build third-party REST API connectors and clean configuration UIs for operations teams. You will own integrations from API schema design to frontend user experience.",
+    "responsibilities": [
+      "Develop reliable webhook and REST integration modules in Node.js.",
+      "Create intuitive frontend configuration forms with strict input validation.",
+      "Document integration guides and troubleshoot edge-case payload errors."
+    ],
+    "featured": false,
+    "postedDate": "2026-12-08T10:30:00.000Z"
+  },
+  {
+    "id": "job-111",
+    "title": "Frontend Consultant (Contract)",
+    "company": "CivicPulse Labs",
+    "companyInfo": "CivicPulse Labs partners with municipal organizations to modernize public service portals.",
+    "location": "Pune, India",
+    "workMode": "Remote",
+    "type": "Contract",
+    "experience": "Senior Level",
+    "salary": "â‚¹18 - 24 LPA",
+    "salaryMin": 1800000,
+    "skills": ["HTML5", "CSS3", "JavaScript (ES6)", "Accessibility (WCAG)", "Performance"],
+    "description": "3-month contract (extendable) to overhaul citizen service forms, optimize mobile responsiveness, and implement client-side validation and accessible error states.",
+    "responsibilities": [
+      "Audit and refactor legacy HTML/CSS/JS portals for mobile-first responsiveness.",
+      "Implement accessible form validation and clear status feedback.",
+      "Deliver production-ready builds tested on Chrome, Edge, and Firefox."
+    ],
+    "featured": false,
+    "postedDate": "2026-12-07T09:45:00.000Z"
+  },
+  {
+    "id": "job-112",
+    "title": "Cloud & DevOps Intern",
+    "company": "CloudNova Technologies",
+    "companyInfo": "CloudNova Technologies builds cloud-native developer analytics platforms trusted by over 400 engineering teams across India and Southeast Asia.",
+    "location": "Bengaluru, India",
+    "workMode": "Hybrid",
+    "type": "Internship",
+    "experience": "Entry Level",
+    "salary": "â‚¹28,000 / month",
+    "salaryMin": 336000,
+    "skills": ["Git", "GitHub Actions", "Node.js", "Linux", "Docker", "REST APIs"],
+    "description": "Learn modern deployment automation, Node.js service monitoring, and CI/CD pipelines alongside our infrastructure engineers.",
+    "responsibilities": [
+      "Automate build, lint, and test checks via GitHub Actions.",
+      "Build lightweight Node.js health-check endpoints and status dashboards.",
+      "Document deployment runbooks for engineering teams."
+    ],
+    "featured": false,
+    "postedDate": "2026-12-10T17:15:00.000Z"
+  }
+]

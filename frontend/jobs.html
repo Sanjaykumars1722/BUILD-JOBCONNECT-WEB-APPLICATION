@@ -1,0 +1,347 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Browse and filter active jobs and internships on JobConnect." />
+  <title>Jobs &amp; Internships – JobConnect</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Plus+Jakarta+Sans:wght@600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css" />
+  <link rel="stylesheet" href="css/style.css" />
+  <link rel="stylesheet" href="css/responsive.css" />
+</head>
+<body>
+  <!-- Navigation -->
+  <header class="navbar">
+    <div class="container nav-container">
+      <a href="index.html" class="logo" aria-label="JobConnect Home">
+        <span class="logo-icon"><i class="fa-solid fa-briefcase"></i></span>
+        Job<span>Connect</span>
+      </a>
+
+      <nav class="nav-menu" id="navMenu" aria-label="Main Navigation">
+        <a href="index.html" class="nav-link">Home</a>
+        <a href="jobs.html" class="nav-link active">Jobs &amp; Internships</a>
+        <a href="about.html" class="nav-link">About</a>
+        <a href="contact.html" class="nav-link">Contact</a>
+      </nav>
+
+      <div class="nav-actions">
+        <button type="button" class="btn btn-primary btn-sm" id="openPostJobBtn">
+          <i class="fa-solid fa-plus"></i>
+          <span class="btn-text-hide">Post a Job</span>
+        </button>
+        <button type="button" class="nav-toggle" id="navToggle" aria-label="Toggle menu" aria-expanded="false">
+          <i class="fa-solid fa-bars"></i>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <!-- Page Header -->
+    <section class="page-header">
+      <div class="container">
+        <h1>Explore Jobs &amp; Internships</h1>
+        <p>Search by title or skill, filter by location, job type, and experience level, and apply in minutes.</p>
+      </div>
+    </section>
+
+    <!-- Filters & Listings -->
+    <section class="section" style="padding-top: 0;">
+      <div class="container">
+        <div class="filters-panel">
+          <form id="jobsFilterForm" class="filters-grid">
+            <div class="filter-group">
+              <label for="filterSearch">Search Title / Skill</label>
+              <input type="text" id="filterSearch" class="input-control" placeholder="e.g. Frontend, Node.js, Intern" />
+            </div>
+
+            <div class="filter-group">
+              <label for="filterLocation">Location</label>
+              <select id="filterLocation" class="select-control">
+                <option value="">All Locations</option>
+                <option value="Bengaluru">Bengaluru, India</option>
+                <option value="Hyderabad">Hyderabad, India</option>
+                <option value="Mumbai">Mumbai, India</option>
+                <option value="Pune">Pune, India</option>
+                <option value="Delhi NCR">Delhi NCR, India</option>
+                <option value="Remote">Remote</option>
+              </select>
+            </div>
+
+            <div class="filter-group">
+              <label for="filterType">Job Type</label>
+              <select id="filterType" class="select-control">
+                <option value="">All Types</option>
+                <option value="Full-Time">Full-Time</option>
+                <option value="Internship">Internship</option>
+                <option value="Part-Time">Part-Time</option>
+                <option value="Contract">Contract</option>
+              </select>
+            </div>
+
+            <div class="filter-group">
+              <label for="filterExperience">Experience</label>
+              <select id="filterExperience" class="select-control">
+                <option value="">All Levels</option>
+                <option value="Entry Level">Entry Level</option>
+                <option value="Mid Level">Mid Level</option>
+                <option value="Senior Level">Senior Level</option>
+              </select>
+            </div>
+
+            <div class="filter-group">
+              <label for="filterSort">Sort By</label>
+              <select id="filterSort" class="select-control">
+                <option value="latest">Latest Posted</option>
+                <option value="salary_desc">Salary: High to Low</option>
+                <option value="oldest">Oldest Posted</option>
+              </select>
+            </div>
+          </form>
+        </div>
+
+        <div class="results-bar">
+          <div class="results-count" id="resultsCount">Loading opportunities...</div>
+          <button type="button" class="btn btn-outline btn-sm" id="clearFiltersBtn">
+            <i class="fa-solid fa-rotate-left"></i> Reset Filters
+          </button>
+        </div>
+
+        <div id="jobsListContainer" class="jobs-grid" aria-live="polite">
+          <!-- Dynamically populated via Fetch API -->
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Footer -->
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div>
+          <a href="index.html" class="logo">
+            <span class="logo-icon"><i class="fa-solid fa-briefcase"></i></span>
+            Job<span>Connect</span>
+          </a>
+          <p>A full-stack Job &amp; Internship Portal connecting students, graduates, and developers with verified career opportunities.</p>
+        </div>
+        <div>
+          <h4>Navigation</h4>
+          <ul class="footer-links">
+            <li><a href="index.html">Home</a></li>
+            <li><a href="jobs.html">Jobs &amp; Internships</a></li>
+            <li><a href="about.html">About Project</a></li>
+            <li><a href="contact.html">Contact Support</a></li>
+          </ul>
+        </div>
+        <div>
+          <h4>Explore Roles</h4>
+          <ul class="footer-links">
+            <li><a href="jobs.html?type=Full-Time">Full-Time Jobs</a></li>
+            <li><a href="jobs.html?type=Internship">Paid Internships</a></li>
+            <li><a href="jobs.html?location=Remote">Remote Positions</a></li>
+            <li><a href="jobs.html?experience=Entry+Level">Entry Level Roles</a></li>
+          </ul>
+        </div>
+        <div>
+          <h4>Technology Stack</h4>
+          <ul class="footer-links">
+            <li><a href="about.html">HTML5, CSS3 &amp; ES6 JavaScript</a></li>
+            <li><a href="about.html">Node.js &amp; Express.js REST API</a></li>
+            <li><a href="about.html">JSON File Persistence</a></li>
+            <li><a href="contact.html">Get in Touch</a></li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <span>&copy; 2026 JobConnect Portal. Built by Sanjay Kumar.</span>
+        <span>Full-Stack Web Development Portfolio Project</span>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Job Details Modal -->
+  <div class="modal-backdrop" id="jobDetailsModal" role="dialog" aria-modal="true" aria-labelledby="modalJobTitle">
+    <div class="modal-dialog">
+      <div class="modal-header">
+        <div>
+          <span class="badge badge-fulltime" id="modalJobBadge">Full-Time</span>
+          <h2 id="modalJobTitle" style="margin-top: 8px; font-size: 1.4rem;">Job Title</h2>
+          <p id="modalJobCompany" style="color: var(--text-secondary); font-weight: 500;">Company Name</p>
+        </div>
+        <button type="button" class="modal-close" data-close-modal="jobDetailsModal" aria-label="Close job details">
+          <i class="fa-solid fa-xmark"></i>
+        </button>
+      </div>
+      <div class="modal-body" id="jobDetailsBody"></div>
+      <div class="modal-footer">
+        <span id="modalJobPosted" style="font-size: 0.85rem; color: var(--text-muted);"></span>
+        <div style="display: flex; gap: 10px;">
+          <button type="button" class="btn btn-outline" data-close-modal="jobDetailsModal">Close</button>
+          <button type="button" class="btn btn-primary" id="modalApplyNowBtn">
+            <i class="fa-solid fa-paper-plane"></i> Apply Now
+          </button>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Application Form Modal -->
+  <div class="modal-backdrop" id="applicationModal" role="dialog" aria-modal="true" aria-labelledby="appModalTitle">
+    <div class="modal-dialog">
+      <div class="modal-header">
+        <div>
+          <span class="section-eyebrow" style="margin-bottom: 4px;">Job Application</span>
+          <h2 id="appModalTitle" style="font-size: 1.35rem;">Apply for Position</h2>
+          <p id="appModalSubtitle" style="color: var(--text-secondary); font-size: 0.92rem;"></p>
+        </div>
+        <button type="button" class="modal-close" data-close-modal="applicationModal" aria-label="Close application form">
+          <i class="fa-solid fa-xmark"></i>
+        </button>
+      </div>
+      <div class="modal-body" id="applicationModalBody">
+        <div id="applicationFormAlert"></div>
+        <form id="applicationForm" class="form-grid" novalidate>
+          <input type="hidden" id="appJobId" name="jobId" />
+
+          <div class="form-row-2">
+            <div class="form-group">
+              <label for="appCandidateName">Full Name <span class="required-mark">*</span></label>
+              <input type="text" id="appCandidateName" class="input-control" placeholder="e.g. Sanjay Kumar" required />
+              <span class="field-error">Please enter your full name (at least 2 characters).</span>
+            </div>
+            <div class="form-group">
+              <label for="appEmail">Email Address <span class="required-mark">*</span></label>
+              <input type="email" id="appEmail" class="input-control" placeholder="you@example.com" required />
+              <span class="field-error">Please enter a valid email address.</span>
+            </div>
+          </div>
+
+          <div class="form-row-2">
+            <div class="form-group">
+              <label for="appPhone">Phone Number <span class="required-mark">*</span></label>
+              <input type="tel" id="appPhone" class="input-control" placeholder="+91 9876543210" required />
+              <span class="field-error">Enter a valid phone number (7–15 digits).</span>
+            </div>
+            <div class="form-group">
+              <label for="appResumeUrl">Resume URL <span class="required-mark">*</span></label>
+              <input type="url" id="appResumeUrl" class="input-control" placeholder="https://drive.google.com/..." required />
+              <span class="field-error">Enter a valid URL starting with http:// or https://.</span>
+            </div>
+          </div>
+
+          <div class="form-group">
+            <label for="appCoverLetter">Cover Letter <span class="required-mark">*</span></label>
+            <textarea id="appCoverLetter" class="textarea-control" rows="4" placeholder="Briefly describe your relevant skills, projects, and interest in this role (minimum 20 characters)..." required></textarea>
+            <span class="field-error">Cover letter must be at least 20 characters.</span>
+          </div>
+
+          <div style="display: flex; justify-content: flex-end; gap: 10px; margin-top: 6px;">
+            <button type="button" class="btn btn-outline" data-close-modal="applicationModal">Cancel</button>
+            <button type="submit" class="btn btn-primary" id="appSubmitBtn">
+              <i class="fa-solid fa-paper-plane"></i> Submit Application
+            </button>
+          </div>
+        </form>
+      </div>
+    </div>
+  </div>
+
+  <!-- Post a Job Modal -->
+  <div class="modal-backdrop" id="postJobModal" role="dialog" aria-modal="true" aria-labelledby="postJobModalTitle">
+    <div class="modal-dialog">
+      <div class="modal-header">
+        <div>
+          <span class="section-eyebrow" style="margin-bottom: 4px;">For Recruiters</span>
+          <h2 id="postJobModalTitle" style="font-size: 1.35rem;">Post a New Job or Internship</h2>
+        </div>
+        <button type="button" class="modal-close" data-close-modal="postJobModal" aria-label="Close post job form">
+          <i class="fa-solid fa-xmark"></i>
+        </button>
+      </div>
+      <div class="modal-body">
+        <div id="postJobAlert"></div>
+        <form id="postJobForm" class="form-grid" novalidate>
+          <div class="form-row-2">
+            <div class="form-group">
+              <label for="postJobTitle">Job Title <span class="required-mark">*</span></label>
+              <input type="text" id="postJobTitle" class="input-control" placeholder="e.g. React Developer" required />
+              <span class="field-error">Job title must be at least 3 characters.</span>
+            </div>
+            <div class="form-group">
+              <label for="postJobCompany">Company Name <span class="required-mark">*</span></label>
+              <input type="text" id="postJobCompany" class="input-control" placeholder="e.g. TechVista Pvt Ltd" required />
+              <span class="field-error">Company name is required.</span>
+            </div>
+          </div>
+
+          <div class="form-row-2">
+            <div class="form-group">
+              <label for="postJobLocation">Location <span class="required-mark">*</span></label>
+              <input type="text" id="postJobLocation" class="input-control" placeholder="e.g. Bengaluru, India or Remote" required />
+              <span class="field-error">Location is required.</span>
+            </div>
+            <div class="form-group">
+              <label for="postJobSalary">Salary / Stipend <span class="required-mark">*</span></label>
+              <input type="text" id="postJobSalary" class="input-control" placeholder="e.g. ₹10 - 14 LPA or ₹25,000 / month" required />
+              <span class="field-error">Salary information is required.</span>
+            </div>
+          </div>
+
+          <div class="form-row-2">
+            <div class="form-group">
+              <label for="postJobType">Job Type <span class="required-mark">*</span></label>
+              <select id="postJobType" class="select-control" required>
+                <option value="Full-Time">Full-Time</option>
+                <option value="Internship">Internship</option>
+                <option value="Part-Time">Part-Time</option>
+                <option value="Contract">Contract</option>
+              </select>
+              <span class="field-error">Select a job type.</span>
+            </div>
+            <div class="form-group">
+              <label for="postJobExperience">Experience Level <span class="required-mark">*</span></label>
+              <select id="postJobExperience" class="select-control" required>
+                <option value="Entry Level">Entry Level</option>
+                <option value="Mid Level">Mid Level</option>
+                <option value="Senior Level">Senior Level</option>
+              </select>
+              <span class="field-error">Select an experience level.</span>
+            </div>
+          </div>
+
+          <div class="form-group">
+            <label for="postJobSkills">Required Skills (comma-separated) <span class="required-mark">*</span></label>
+            <input type="text" id="postJobSkills" class="input-control" placeholder="HTML5, CSS3, JavaScript, Node.js" required />
+            <span class="field-error">Provide at least one skill.</span>
+          </div>
+
+          <div class="form-group">
+            <label for="postJobDescription">Job Description <span class="required-mark">*</span></label>
+            <textarea id="postJobDescription" class="textarea-control" rows="3" placeholder="Describe the role, team, and expectations (min 20 characters)..." required></textarea>
+            <span class="field-error">Description must be at least 20 characters.</span>
+          </div>
+
+          <div style="display: flex; justify-content: flex-end; gap: 10px;">
+            <button type="button" class="btn btn-outline" data-close-modal="postJobModal">Cancel</button>
+            <button type="submit" class="btn btn-primary" id="postJobSubmitBtn">
+              <i class="fa-solid fa-plus"></i> Publish Job
+            </button>
+          </div>
+        </form>
+      </div>
+    </div>
+  </div>
+
+  <div class="toast-container" id="toastContainer" aria-live="polite"></div>
+
+  <script src="js/api.js"></script>
+  <script src="js/application.js"></script>
+  <script src="js/jobs.js"></script>
+  <script src="js/main.js"></script>
+</body>
+</html>

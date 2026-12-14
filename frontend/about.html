@@ -1,0 +1,297 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Learn about JobConnect – a full-stack job and internship portal built with HTML5, CSS3, ES6 JavaScript, Node.js, and Express.js." />
+  <title>About – JobConnect</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Plus+Jakarta+Sans:wght@600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css" />
+  <link rel="stylesheet" href="css/style.css" />
+  <link rel="stylesheet" href="css/responsive.css" />
+</head>
+<body>
+  <header class="navbar">
+    <div class="container nav-container">
+      <a href="index.html" class="logo" aria-label="JobConnect Home">
+        <span class="logo-icon"><i class="fa-solid fa-briefcase"></i></span>
+        Job<span>Connect</span>
+      </a>
+
+      <nav class="nav-menu" id="navMenu" aria-label="Main Navigation">
+        <a href="index.html" class="nav-link">Home</a>
+        <a href="jobs.html" class="nav-link">Jobs &amp; Internships</a>
+        <a href="about.html" class="nav-link active">About</a>
+        <a href="contact.html" class="nav-link">Contact</a>
+      </nav>
+
+      <div class="nav-actions">
+        <button type="button" class="btn btn-primary btn-sm" id="openPostJobBtn">
+          <i class="fa-solid fa-plus"></i>
+          <span class="btn-text-hide">Post a Job</span>
+        </button>
+        <button type="button" class="nav-toggle" id="navToggle" aria-label="Toggle menu" aria-expanded="false">
+          <i class="fa-solid fa-bars"></i>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <section class="page-header">
+      <div class="container">
+        <h1>About JobConnect</h1>
+        <p>Bridging talented students and software professionals with transparent job and internship opportunities.</p>
+      </div>
+    </section>
+
+    <!-- Project Introduction & Objectives -->
+    <section class="section">
+      <div class="container">
+        <div class="two-col-grid">
+          <article class="card-panel">
+            <span class="section-eyebrow">Project Introduction</span>
+            <h2 style="margin-bottom: 14px;">What is JobConnect?</h2>
+            <p style="color: var(--text-secondary); margin-bottom: 14px;">
+              <strong>JobConnect</strong> is a full-stack Job &amp; Internship Portal engineered to demonstrate end-to-end modern web development — from responsive semantic UI design to RESTful backend APIs with persistent JSON storage.
+            </p>
+            <p style="color: var(--text-secondary);">
+              Unlike static templates, every job listing, filter result, dashboard statistic, and candidate application on JobConnect flows dynamically through Node.js and Express.js endpoints using the browser's Fetch API.
+            </p>
+          </article>
+
+          <article class="card-panel">
+            <span class="section-eyebrow">Website Objectives</span>
+            <h2 style="margin-bottom: 14px;">Core Goals &amp; Value</h2>
+            <ul class="detail-list" style="gap: 10px;">
+              <li><strong>Streamlined Discovery:</strong> Help students and engineers find relevant jobs and internships quickly using keyword search, location, type, and experience filters.</li>
+              <li><strong>Transparent Role Details:</strong> Present clear salary ranges, required skills, responsibilities, and company context before applying.</li>
+              <li><strong>Validated Submissions:</strong> Prevent invalid or duplicate applications through synchronized client-side and server-side validation.</li>
+              <li><strong>Cross-Device Usability:</strong> Deliver an intuitive experience across desktop, tablet, and mobile viewports.</li>
+            </ul>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Key Features -->
+    <section class="section section-alt">
+      <div class="container">
+        <div class="section-header">
+          <div>
+            <span class="section-eyebrow">Capabilities</span>
+            <h2 class="section-title">Implemented Portal Features</h2>
+          </div>
+        </div>
+        <div class="features-grid">
+          <article class="feature-card">
+            <div class="feature-icon"><i class="fa-solid fa-database"></i></div>
+            <h3>Dynamic REST API Integration</h3>
+            <p>All listings, stats, and applications are fetched and persisted via Express.js routes (`GET`, `POST`) with structured JSON responses.</p>
+          </article>
+          <article class="feature-card">
+            <div class="feature-icon"><i class="fa-solid fa-filter"></i></div>
+            <h3>Multi-Criteria Filtering</h3>
+            <p>Combine title search, city/remote filtering, job type, experience level, and sort order with instant URL-synced updates.</p>
+          </article>
+          <article class="feature-card">
+            <div class="feature-icon"><i class="fa-solid fa-shield-check"></i></div>
+            <h3>Duplicate &amp; Input Guardrails</h3>
+            <p>Validates email, phone, resume URLs, and cover letter depth while blocking duplicate applications for the same role.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Technologies Used -->
+    <section class="section">
+      <div class="container">
+        <div class="section-header">
+          <div>
+            <span class="section-eyebrow">Architecture</span>
+            <h2 class="section-title">Technologies &amp; Tools Used</h2>
+            <p class="section-subtitle">Clean separation of concerns between a responsive vanilla ES6 frontend and an Express.js REST backend.</p>
+          </div>
+        </div>
+
+        <div class="tech-grid">
+          <div class="tech-item">
+            <i class="fa-brands fa-html5"></i>
+            <h4>HTML5</h4>
+            <p>Semantic page structure &amp; accessible dialogs</p>
+          </div>
+          <div class="tech-item">
+            <i class="fa-brands fa-css3-alt"></i>
+            <h4>CSS3</h4>
+            <p>Flexbox, CSS Grid, variables &amp; responsive breakpoints</p>
+          </div>
+          <div class="tech-item">
+            <i class="fa-brands fa-js"></i>
+            <h4>JavaScript (ES6+)</h4>
+            <p>Fetch API, async/await &amp; dynamic DOM rendering</p>
+          </div>
+          <div class="tech-item">
+            <i class="fa-brands fa-node-js"></i>
+            <h4>Node.js &amp; Express</h4>
+            <p>RESTful routes, validation &amp; JSON persistence</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- CTA -->
+    <section class="section" style="padding-top: 0;">
+      <div class="container">
+        <div class="cta-banner">
+          <div>
+            <h2>Start Exploring Live Roles</h2>
+            <p>Check out current job openings or reach out via our Contact page with questions.</p>
+          </div>
+          <div class="cta-actions">
+            <a href="jobs.html" class="btn btn-white btn-lg">Browse Jobs</a>
+            <a href="contact.html" class="btn btn-outline btn-lg" style="border-color: rgba(255,255,255,0.45); color: #ffffff; background: transparent;">Contact Us</a>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div>
+          <a href="index.html" class="logo">
+            <span class="logo-icon"><i class="fa-solid fa-briefcase"></i></span>
+            Job<span>Connect</span>
+          </a>
+          <p>A full-stack Job &amp; Internship Portal connecting students, graduates, and developers with verified career opportunities.</p>
+        </div>
+        <div>
+          <h4>Navigation</h4>
+          <ul class="footer-links">
+            <li><a href="index.html">Home</a></li>
+            <li><a href="jobs.html">Jobs &amp; Internships</a></li>
+            <li><a href="about.html">About Project</a></li>
+            <li><a href="contact.html">Contact Support</a></li>
+          </ul>
+        </div>
+        <div>
+          <h4>Explore Roles</h4>
+          <ul class="footer-links">
+            <li><a href="jobs.html?type=Full-Time">Full-Time Jobs</a></li>
+            <li><a href="jobs.html?type=Internship">Paid Internships</a></li>
+            <li><a href="jobs.html?location=Remote">Remote Positions</a></li>
+            <li><a href="jobs.html?experience=Entry+Level">Entry Level Roles</a></li>
+          </ul>
+        </div>
+        <div>
+          <h4>Technology Stack</h4>
+          <ul class="footer-links">
+            <li><a href="about.html">HTML5, CSS3 &amp; ES6 JavaScript</a></li>
+            <li><a href="about.html">Node.js &amp; Express.js REST API</a></li>
+            <li><a href="about.html">JSON File Persistence</a></li>
+            <li><a href="contact.html">Get in Touch</a></li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <span>&copy; 2026 JobConnect Portal. Built by Sanjay Kumar.</span>
+        <span>Full-Stack Web Development Portfolio Project</span>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Post a Job Modal -->
+  <div class="modal-backdrop" id="postJobModal" role="dialog" aria-modal="true" aria-labelledby="postJobModalTitle">
+    <div class="modal-dialog">
+      <div class="modal-header">
+        <div>
+          <span class="section-eyebrow" style="margin-bottom: 4px;">For Recruiters</span>
+          <h2 id="postJobModalTitle" style="font-size: 1.35rem;">Post a New Job or Internship</h2>
+        </div>
+        <button type="button" class="modal-close" data-close-modal="postJobModal" aria-label="Close post job form">
+          <i class="fa-solid fa-xmark"></i>
+        </button>
+      </div>
+      <div class="modal-body">
+        <div id="postJobAlert"></div>
+        <form id="postJobForm" class="form-grid" novalidate>
+          <div class="form-row-2">
+            <div class="form-group">
+              <label for="postJobTitle">Job Title <span class="required-mark">*</span></label>
+              <input type="text" id="postJobTitle" class="input-control" placeholder="e.g. React Developer" required />
+              <span class="field-error">Job title must be at least 3 characters.</span>
+            </div>
+            <div class="form-group">
+              <label for="postJobCompany">Company Name <span class="required-mark">*</span></label>
+              <input type="text" id="postJobCompany" class="input-control" placeholder="e.g. TechVista Pvt Ltd" required />
+              <span class="field-error">Company name is required.</span>
+            </div>
+          </div>
+
+          <div class="form-row-2">
+            <div class="form-group">
+              <label for="postJobLocation">Location <span class="required-mark">*</span></label>
+              <input type="text" id="postJobLocation" class="input-control" placeholder="e.g. Bengaluru, India or Remote" required />
+              <span class="field-error">Location is required.</span>
+            </div>
+            <div class="form-group">
+              <label for="postJobSalary">Salary / Stipend <span class="required-mark">*</span></label>
+              <input type="text" id="postJobSalary" class="input-control" placeholder="e.g. ₹10 - 14 LPA or ₹25,000 / month" required />
+              <span class="field-error">Salary information is required.</span>
+            </div>
+          </div>
+
+          <div class="form-row-2">
+            <div class="form-group">
+              <label for="postJobType">Job Type <span class="required-mark">*</span></label>
+              <select id="postJobType" class="select-control" required>
+                <option value="Full-Time">Full-Time</option>
+                <option value="Internship">Internship</option>
+                <option value="Part-Time">Part-Time</option>
+                <option value="Contract">Contract</option>
+              </select>
+              <span class="field-error">Select a job type.</span>
+            </div>
+            <div class="form-group">
+              <label for="postJobExperience">Experience Level <span class="required-mark">*</span></label>
+              <select id="postJobExperience" class="select-control" required>
+                <option value="Entry Level">Entry Level</option>
+                <option value="Mid Level">Mid Level</option>
+                <option value="Senior Level">Senior Level</option>
+              </select>
+              <span class="field-error">Select an experience level.</span>
+            </div>
+          </div>
+
+          <div class="form-group">
+            <label for="postJobSkills">Required Skills (comma-separated) <span class="required-mark">*</span></label>
+            <input type="text" id="postJobSkills" class="input-control" placeholder="HTML5, CSS3, JavaScript, Node.js" required />
+            <span class="field-error">Provide at least one skill.</span>
+          </div>
+
+          <div class="form-group">
+            <label for="postJobDescription">Job Description <span class="required-mark">*</span></label>
+            <textarea id="postJobDescription" class="textarea-control" rows="3" placeholder="Describe the role, team, and expectations (min 20 characters)..." required></textarea>
+            <span class="field-error">Description must be at least 20 characters.</span>
+          </div>
+
+          <div style="display: flex; justify-content: flex-end; gap: 10px;">
+            <button type="button" class="btn btn-outline" data-close-modal="postJobModal">Cancel</button>
+            <button type="submit" class="btn btn-primary" id="postJobSubmitBtn">
+              <i class="fa-solid fa-plus"></i> Publish Job
+            </button>
+          </div>
+        </form>
+      </div>
+    </div>
+  </div>
+
+  <div class="toast-container" id="toastContainer" aria-live="polite"></div>
+
+  <script src="js/api.js"></script>
+  <script src="js/main.js"></script>
+</body>
+</html>

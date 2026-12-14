@@ -1,0 +1,28 @@
+[
+  {
+    "id": "app-1001",
+    "jobId": "job-101",
+    "jobTitle": "Frontend Developer",
+    "company": "CloudNova Technologies",
+    "candidateName": "Aarav Sharma",
+    "email": "aarav.sharma@example.com",
+    "phone": "+91 9876543210",
+    "resumeUrl": "https://drive.google.com/file/d/aarav-sharma-resume/view",
+    "coverLetter": "I have built several responsive web applications using HTML5, CSS3, ES6 JavaScript, and Express.js REST APIs, and I am excited to contribute to CloudNova Technologies' frontend team.",
+    "status": "Submitted",
+    "submittedAt": "2026-12-13T12:10:00.000Z"
+  },
+  {
+    "id": "app-1002",
+    "jobId": "job-102",
+    "jobTitle": "Full-Stack Web Development Intern",
+    "company": "FinEdge Solutions",
+    "candidateName": "Priya Nair",
+    "email": "priya.nair@example.com",
+    "phone": "+91 9123456789",
+    "resumeUrl": "https://github.com/priyanair-dev/resume",
+    "coverLetter": "As a final-year Computer Science student passionate about full-stack JavaScript development, I would love to apply my Node.js and Fetch API skills as an intern at FinEdge Solutions.",
+    "status": "Submitted",
+    "submittedAt": "2026-12-14T09:15:00.000Z"
+  }
+]

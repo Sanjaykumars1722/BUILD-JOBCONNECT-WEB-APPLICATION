@@ -1,0 +1,23 @@
+{
+  "name": "jobconnect-backend",
+  "version": "1.0.0",
+  "description": "RESTful backend API for JobConnect - Job & Internship Portal",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "dev": "node --watch server.js"
+  },
+  "keywords": [
+    "job-portal",
+    "internship",
+    "express",
+    "rest-api",
+    "nodejs"
+  ],
+  "author": "Sanjay Kumar",
+  "license": "MIT",
+  "dependencies": {
+    "cors": "^2.8.5",
+    "express": "^4.21.2"
+  }
+}
