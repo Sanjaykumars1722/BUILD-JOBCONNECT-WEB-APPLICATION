@@ -2,6 +2,9 @@
 
 A complete, responsive full-stack web application for discovering verified jobs and internship opportunities, filtering roles in real time, reviewing role details, posting new openings, and submitting validated job applications via a Node.js & Express.js REST API.
 
+**Project Repository:** [https://github.com/Sanjaykumars1722/BUILD-JOBCONNECT-WEB-APPLICATION](https://github.com/Sanjaykumars1722/BUILD-JOBCONNECT-WEB-APPLICATION)  
+**Developer Profile:** [https://github.com/Sanjaykumars1722](https://github.com/Sanjaykumars1722)
+
 ---
 
 ## Project Overview
